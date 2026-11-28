@@ -1,15 +1,16 @@
 import logging
+from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
-import signalplot
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 # Set up matplotlib style
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 
-signalplot.apply(font_family="serif")
 
 
 # Simulate a Wiener process

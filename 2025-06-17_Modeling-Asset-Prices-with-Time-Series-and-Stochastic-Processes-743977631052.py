@@ -2,11 +2,13 @@
 
 # Set up matplotlib style
 
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
-import signalplot
 
-signalplot.apply(font_family="serif")
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
+
 
 
 # Simulate a Wiener process
